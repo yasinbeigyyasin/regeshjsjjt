@@ -1,0 +1,97 @@
+/* -- عمومی -- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html { scroll-behavior: auto; }
+body { font-family: 'Vazirmatn', sans-serif; background-color: #ffffff; color: #333; direction: rtl; }
+
+/* -- انیمیشن -- */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+
+/* -- هدر -- */
+header { background-color: #f6821f; color: white; padding: 20px 15px; text-align: center; border-bottom-left-radius: 30px; border-bottom-right-radius: 30px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); }
+.header-title { display: flex; justify-content: center; align-items: center; margin-bottom: 5px; }
+.header-title img { height: 45px; position: relative; top: -5px; }
+header h1 { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 2.5rem; letter-spacing: 1px; margin: 0; margin-left: 15px; }
+header p { font-size: 1rem; opacity: 0.9; margin: 0; }
+
+/* -- نوار ناوبری -- */
+.menu-nav { display: flex; justify-content: center; gap: 20px; padding: 10px 0; background-color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.07); border-bottom: 1px solid #f0f0f0; }
+.menu-nav a { text-decoration: none; color: #666; font-size: 0.9rem; font-weight: 700; padding: 8px 0; border-bottom: 2px solid transparent; transition: all 0.3s ease; cursor: pointer; }
+.menu-nav a:hover { color: #000; }
+.menu-nav a.active { color: #f6821f; border-bottom-color: #f6821f; }
+
+/* -- محتوای اصلی و بخش‌های منو -- */
+main { padding: 20px 15px; }
+.menu-category { display: none; }
+.menu-category.active-category { display: block; animation: fadeIn 0.5s ease-out; }
+.menu-category h2 { font-size: 1.5rem; margin-bottom: 15px; color: #333; padding-bottom: 5px; border-bottom: 2px solid #f6821f; display: inline-block; }
+.section-divider { border-top: 1px solid #eee; margin: 25px 0; }
+
+/* -- هر آیتم منو -- */
+.menu-item { display: flex; align-items: center; background-color: #fff5eb; padding: 15px; border-radius: 20px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.menu-item:hover { transform: translateY(-5px); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); }
+
+.item-details {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 80px;
+}
+
+.item-details h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.ingredients {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+/* -- استایل جدید برای نگهدارنده قیمت -- */
+.price-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-top: auto; 
+    align-self: flex-end;
+}
+
+/* -- استایل جدید برای قیمت اصلی (خط خورده) -- */
+.original-price {
+    font-size: 0.85rem;
+    color: #999;
+    text-decoration: line-through; /* خط روی قیمت */
+    text-decoration-color: red; /* رنگ خط را قرمز می‌کند */
+    margin-bottom: 2px;
+}
+
+/* -- استایل باکس قیمت نهایی -- */
+.price {
+    display: inline-block;
+    background-color: #f6821f;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.menu-item img { width: 80px; height: 80px; object-fit: cover; border-radius: 15px; margin-left: 15px; }
+
+
+/* -- طراحی واکنش‌گرا (Responsive) برای موبایل -- */
+@media (max-width: 480px) {
+    .item-details h3 { font-size: 1.1rem; }
+    .price { font-size: 1rem; padding: 4px 10px; }
+    .original-price { font-size: 0.8rem; }
+    .menu-item img { width: 70px; height: 70px; }
+    .item-details { min-height: 70px; }
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منوی کافه E1even</title>
+    
+    <!-- ======== کدهای جدید در اینجا اضافه شده‌اند ======== -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#f6821f">
+    
+    <!-- برای سافاری در iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="کافه E1even">
+    <!-- <link rel="apple-touch-icon" href="logo-192.png"> -->
+    <!-- ==================================================== -->
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- ... بقیه لینک‌های فونت ... -->
+</head>
+<body>
+
+    <header>
+        <div class="header-title">
+            <h1>E1even</h1>
+            <img src="logo.png" alt="لوگوی کافه E1even">
+        </div>
+        <p>تجربه‌ای متفاوت از طعم</p>
+    </header>
+
+    <nav class="menu-nav">
+        <a href="#sandwiches">ساندویچ</a>
+        <a href="#appetizers">پیش غذا</a>
+        <a href="#coffee">قهوه</a>
+        <a href="#drinks">نوشیدنی سرد</a>
+    </nav>
+
+    <main>
+        <!-- بخش ساندویچ‌ها -->
+        <section id="sandwiches" class="menu-category">
+            <h2>ساندویچ‌های ویژه</h2>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1553909489-cd47e0907910?w=600" alt="ساندویچ ژامبون">
+                <div class="item-details">
+                    <h3>ژامبون گوشت و پنیر</h3>
+                    <p class="ingredients">ژامبون گوشت ۹۰٪، پنیر گودا، گوجه، خیارشور، کاهو</p>
+                    <!-- ساختار جدید برای قیمت با تخفیف -->
+                    <div class="price-wrapper">
+                        <del class="original-price">175,000</del>
+                        <span class="price">155,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1626078302349-4c1b9247137a?w=600" alt="ساندویچ مرغ و قارچ">
+                <div class="item-details">
+                    <h3>مرغ و قارچ مخصوص</h3>
+                    <p class="ingredients">فیله مرغ، قارچ، پنیر پیتزا، سس مخصوص، سبزیجات</p>
+                    <!-- ساختار قیمت برای آیتم بدون تخفیف -->
+                    <div class="price-wrapper">
+                        <span class="price">170,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- بخش پیش غذا و سالاد -->
+        <section id="appetizers" class="menu-category">
+            <h2>پیش غذا و سالاد</h2>
+             <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1541592106381-b58e0633fb20?w=600" alt="سیب زمینی سرخ کرده">
+                <div class="item-details">
+                    <h3>سیب زمینی سرخ کرده</h3>
+                    <p class="ingredients">همراه با سس کچاپ و مایونز</p>
+                    <div class="price-wrapper">
+                        <span class="price">95,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=600" alt="سالاد فصل">
+                <div class="item-details">
+                    <h3>سالاد فصل</h3>
+                    <p class="ingredients">کاهو، گوجه، خیار، هویج با سس مخصوص</p>
+                    <div class="price-wrapper">
+                         <span class="price">80,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="section-divider"></div>
+
+        <!-- بخش قهوه و نوشیدنی گرم -->
+        <section id="coffee" class="menu-category">
+            <h2>قهوه و نوشیدنی گرم</h2>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1511920183353-3c1356ce727e?w=600" alt="اسپرسو">
+                <div class="item-details">
+                    <h3>اسپرسو</h3>
+                    <p class="ingredients">عصاره خالص قهوه با کرمای غلیظ</p>
+                    <div class="price-wrapper">
+                        <span class="price">60,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1572442388855-4341a754b574?w=600" alt="کافه لاته">
+                <div class="item-details">
+                    <h3>کافه لاته</h3>
+                    <p class="ingredients">ترکیب اسپرسو و شیر بخار داده شده همراه با لاته آرت</p>
+                    <!-- ساختار جدید برای قیمت با تخفیف -->
+                    <div class="price-wrapper">
+                        <del class="original-price">95,000</del>
+                        <span class="price">85,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- بخش نوشیدنی‌های سرد -->
+        <section id="drinks" class="menu-category">
+            <h2>نوشیدنی‌های سرد</h2>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600" alt="کوکاکولا">
+                <div class="item-details">
+                    <h3>کوکاکولا</h3>
+                    <p class="ingredients">قوطی ۳۳۰ میلی‌لیتر</p>
+                    <div class="price-wrapper">
+                        <span class="price">30,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1624517452488-04869289c313?w=600" alt="پپسی">
+                <div class="item-details">
+                    <h3>پپسی</h3>
+                    <p class="ingredients">قوطی ۳۳۰ میلی‌لیتر</p>
+                    <div class="price-wrapper">
+                        <span class="price">30,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
